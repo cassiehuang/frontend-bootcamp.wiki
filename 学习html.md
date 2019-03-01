@@ -32,4 +32,7 @@
 * td th
 ### form
 * form
-* input
+* label for="inputName"
+* input type[radio,checkbox,text,color,date]
+* select option  下拉框
+* submit
